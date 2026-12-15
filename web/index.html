@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TimKita</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f2;color:#193f36;margin:10vh auto;padding:0 18px;max-width:700px;font:16px/1.5 system-ui}
+main{background:white;padding:clamp(18px,5vw,40px);border:1px solid #d9e2dc;border-radius:22px}
+h1{letter-spacing:-1px;margin:0}p,small{color:#567066}form,li,header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+input,button{font:inherit;border-radius:10px;border:1px solid #ccd9d4;padding:11px}
+input,li div,h2{flex:1;min-width:120px;overflow-wrap:anywhere}button{cursor:pointer;background:#11664f;color:white;border-color:transparent}
+li button,header button{background:#edf4f1;color:#11664f}ul{padding:0}li{padding:16px 0;border-top:1px solid #e5ede8}
+small{display:block}#error{color:#ac3521}[hidden]{display:none}button:hover{filter:brightness(.91)}
+</style>
+<main><h1>TimKita</h1><p>Catat pekerjaan dan pantau kemajuan tim.</p>
+<form id="login"><input type="password" aria-label="Kunci tim" placeholder="Kunci tim" required><button>Masuk</button></form>
+<section hidden><header><h2></h2><button id="exit">Keluar</button></header>
+<form id="add"><input maxlength="120" required aria-label="Judul tugas" placeholder="Tulis tugas baru"><button>Tambah</button></form>
+<p id="count"></p><ul></ul></section><div id="error" role="alert"></div></main>
+<script src="/dayjs.js"></script><script src="/app.js"></script></html>
